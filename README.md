@@ -60,3 +60,6 @@ transcribe.start({
 ## Why Next.js and not pure React?
 
 This is a complete example which shows best practice on how to use temporary API keys (to not expose API keys to the client). For that, we use Next.js API routes (but could as well use any other backend).
+
+
+TechDost is built with Next.js, TypeScript and Tailwind CSS.
